@@ -1,0 +1,15 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "bruno_collection_dir": "/Volumes/EXT_AGI/ext-agi-library/tools/bruno",
+  "bruno_env": "sandbox",
+  "execute_live_cli": false,
+  "expected_collections": [
+    "ZUGFeRD / E-Rechnung Validator",
+    "lexoffice / Lexware Office",
+    "sevdesk",
+    "HERO Handwerkersoftware",
+    "pds SHK / pds Software",
+    "orderbird",
+    "Vorlage"
+  ]
+}

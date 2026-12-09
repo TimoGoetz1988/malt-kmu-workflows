@@ -1,0 +1,27 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "source_system": "hero",
+  "target_system": "lexware",
+  "external_id": "HERO-DOC-150798",
+  "document_type": "customer_documents",
+  "project_nr": "P-2026-402",
+  "document_number": "AR-2026-4021",
+  "issue_date": "2026-11-29",
+  "due_date": "2026-12-13",
+  "party_name": "Bauherr Weber GmbH",
+  "currency": "EUR",
+  "net_amount": "2500.00",
+  "tax_amount": "475.00",
+  "gross_amount": "2975.00",
+  "finalize_requested": false,
+  "line_items": [
+    {
+      "description": "Waermepumpen-Inbetriebnahme laut HERO Aufmass P-2026-402",
+      "net_amount": "2500.00",
+      "tax_rate": "19",
+      "tax_amount": "475.00",
+      "gross_amount": "2975.00",
+      "category_id": "[ZU_PRÜFEN_IN_BRUNO_SANDBOX:categoryId]"
+    }
+  ]
+}

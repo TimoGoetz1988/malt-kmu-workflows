@@ -1,0 +1,20 @@
+{
+  "id": "02_buchhaltung_branchen_sync",
+  "name": "Buchhaltung und Branchen-Sync",
+  "version": "1.0.0",
+  "status": "built_and_tested",
+  "dry_run_default": true,
+  "entrypoint": "02_buchhaltung_branchen_sync/src/workflow.py",
+  "schema": "02_buchhaltung_branchen_sync/schemas/input_schema.json",
+  "fixtures": [
+    "sample_input.json",
+    "finalize_without_token.json",
+    "bad_tax_rate.json",
+    "cross_tenant.json",
+    "injection.json"
+  ],
+  "offer_price_eur": 3900,
+  "offer_duration_workdays": "8-10",
+  "docs": "02_buchhaltung_branchen_sync/README.md",
+  "test_report": "tests/RESULTS.md"
+}

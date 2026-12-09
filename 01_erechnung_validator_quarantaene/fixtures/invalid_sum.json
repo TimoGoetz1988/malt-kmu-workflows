@@ -1,0 +1,25 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "document_format": "XRECHNUNG_XML",
+  "invoice_number": "RE-2026-88499",
+  "issue_date": "2026-11-28",
+  "due_date": "2026-12-28",
+  "supplier_vat_id": "DE123456789",
+  "supplier_name": "Grosshandel Mueller KG",
+  "supplier_iban": "DE89370400440532013000",
+  "currency": "EUR",
+  "net_amount": "1000.00",
+  "tax_amount": "190.00",
+  "gross_amount": "1250.00",
+  "remark": "Summe manipuliert",
+  "line_items": [
+    {
+      "description": "Hocheffizienzpumpe DN25",
+      "net_amount": "1000.00",
+      "tax_rate": "19",
+      "tax_amount": "190.00",
+      "gross_amount": "1190.00",
+      "category_id": "TEST"
+    }
+  ]
+}

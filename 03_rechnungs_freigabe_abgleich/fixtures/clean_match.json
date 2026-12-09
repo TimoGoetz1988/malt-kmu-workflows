@@ -1,0 +1,41 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "invoice": {
+    "invoice_number": "RE-2026-88413",
+    "supplier_vat_id": "DE123456789",
+    "gross_amount": "1190.00",
+    "net_amount": "1000.00",
+    "issue_date": "2026-11-28",
+    "lines": [
+      {
+        "sku": "PUMP-DN25",
+        "description": "Hocheffizienzpumpe DN25",
+        "quantity": "2",
+        "unit_price_net": "500.00",
+        "net_amount": "1000.00"
+      }
+    ]
+  },
+  "purchase_order": {
+    "po_number": "BEST-2026-120",
+    "supplier_vat_id": "DE123456789",
+    "net_amount": "1000.00",
+    "lines": [
+      {
+        "sku": "PUMP-DN25",
+        "quantity": "2",
+        "unit_price_net": "500.00"
+      }
+    ]
+  },
+  "delivery_note": {
+    "delivery_note_number": "LS-2026-992",
+    "delivery_date": "2026-11-25",
+    "lines": [
+      {
+        "sku": "PUMP-DN25",
+        "delivered_quantity": "2"
+      }
+    ]
+  }
+}

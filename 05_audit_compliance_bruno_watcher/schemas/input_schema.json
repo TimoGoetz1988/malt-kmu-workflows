@@ -1,0 +1,17 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow05AuditBrunoWatcherInput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tenant_id", "bruno_collection_dir", "bruno_env", "execute_live_cli"],
+  "properties": {
+    "tenant_id": { "type": "string" },
+    "bruno_collection_dir": { "type": "string" },
+    "bruno_env": { "type": "string" },
+    "execute_live_cli": { "type": "boolean" },
+    "expected_collections": {
+      "type": "array",
+      "items": { "type": "string" }
+    }
+  }
+}

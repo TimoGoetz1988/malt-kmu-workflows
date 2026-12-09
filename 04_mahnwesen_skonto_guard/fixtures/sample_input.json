@@ -1,0 +1,42 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "evaluation_date": "2026-12-01",
+  "target_system": "lexware",
+  "open_items": [
+    {
+      "direction": "PAYABLE",
+      "document_number": "ER-2026-901",
+      "counterparty_name": "Grosshandel Mueller KG",
+      "gross_amount": "2380.00",
+      "paid_amount": "0.00",
+      "due_date": "2026-12-20",
+      "skonto_deadline": "2026-12-03",
+      "skonto_percent": "3.00",
+      "status_code": "open",
+      "has_open_dispute": false
+    },
+    {
+      "direction": "RECEIVABLE",
+      "document_number": "AR-2026-3990",
+      "counterparty_name": "Praxis Dr. Klein",
+      "gross_amount": "1450.00",
+      "paid_amount": "0.00",
+      "due_date": "2026-11-10",
+      "status_code": "open",
+      "current_dunning_level": 0,
+      "has_open_dispute": true,
+      "dispute_reason": "Kunde reklamiert Thermostatventil-Nachjustierung"
+    },
+    {
+      "direction": "RECEIVABLE",
+      "document_number": "AR-2026-3950",
+      "counterparty_name": "Hausverwaltung Sued GmbH",
+      "gross_amount": "3200.00",
+      "paid_amount": "0.00",
+      "due_date": "2026-11-12",
+      "status_code": "open",
+      "current_dunning_level": 0,
+      "has_open_dispute": false
+    }
+  ]
+}

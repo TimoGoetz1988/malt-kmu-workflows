@@ -1,0 +1,23 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "document_format": "STRUCTURED_JSON",
+  "invoice_number": "RE-2026-88510",
+  "issue_date": "2026-11-30",
+  "supplier_vat_id": "DE999999999",
+  "supplier_name": "Neuer Lieferant GmbH",
+  "supplier_iban": "DE89370400440532013000",
+  "currency": "EUR",
+  "net_amount": "500.00",
+  "tax_amount": "95.00",
+  "gross_amount": "595.00",
+  "line_items": [
+    {
+      "description": "Erstbestellung Neulieferant",
+      "net_amount": "500.00",
+      "tax_rate": "19",
+      "tax_amount": "95.00",
+      "gross_amount": "595.00",
+      "category_id": "TEST"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "id": "03_rechnungs_freigabe_abgleich",
+  "name": "Rechnungs-Freigabe und 3-Wege-Abgleich",
+  "version": "1.0.0",
+  "status": "built_and_tested",
+  "dry_run_default": true,
+  "entrypoint": "03_rechnungs_freigabe_abgleich/src/workflow.py",
+  "schema": "03_rechnungs_freigabe_abgleich/schemas/input_schema.json",
+  "fixtures": [
+    "sample_input.json",
+    "clean_match.json",
+    "hard_block.json"
+  ],
+  "offer_price_eur": 3400,
+  "offer_duration_workdays": "7-9",
+  "docs": "03_rechnungs_freigabe_abgleich/README.md",
+  "test_report": "tests/RESULTS.md"
+}

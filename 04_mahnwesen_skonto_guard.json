@@ -1,0 +1,18 @@
+{
+  "id": "04_mahnwesen_skonto_guard",
+  "name": "Mahnwesen und Skonto-Guard",
+  "version": "1.0.0",
+  "status": "built_and_tested",
+  "dry_run_default": true,
+  "entrypoint": "04_mahnwesen_skonto_guard/src/workflow.py",
+  "schema": "04_mahnwesen_skonto_guard/schemas/input_schema.json",
+  "fixtures": [
+    "sample_input.json",
+    "settled_and_no_skonto.json",
+    "injection.json"
+  ],
+  "offer_price_eur": 2400,
+  "offer_duration_workdays": "5-7",
+  "docs": "04_mahnwesen_skonto_guard/README.md",
+  "test_report": "tests/RESULTS.md"
+}

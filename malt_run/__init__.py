@@ -1,0 +1,1 @@
+"""CLI-Einstieg für Manifest-basierte Workflow-Ausführung (lokal und Container)."""

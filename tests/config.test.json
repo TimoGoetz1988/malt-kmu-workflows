@@ -1,0 +1,32 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "company_name": "Muster SHK Meisterbetrieb GmbH",
+  "country": "DE",
+  "currency": "EUR",
+  "safe_mode": false,
+  "accounting_adapter": "lexware",
+  "industry_adapter": "hero",
+  "dry_run": true,
+  "thresholds": {
+    "amount_jump_multiplier": "2.00",
+    "max_auto_draft_eur": "15000.00",
+    "match_tolerance_percent": "2.00",
+    "match_tolerance_abs_eur": "25.00",
+    "min_skonto_saving_eur": "15.00",
+    "max_dunning_level_draft": 2
+  },
+  "rate_limits": { "lexware_rps": 2, "sevdesk_rps": 5, "hero_rps": 5 },
+  "known_suppliers": {
+    "DE123456789": {
+      "name": "Grosshandel Mueller KG",
+      "iban": "DE89370400440532013000",
+      "median_invoice_eur": "1200.00"
+    }
+  },
+  "storage": {
+    "audit_log_path": "var/test_run/audit/audit_log.jsonl",
+    "state_db_path": "var/test_run/state/idempotency_store.json",
+    "quarantine_dir": "var/test_run/quarantine",
+    "draft_outbox_dir": "var/test_run/drafts"
+  }
+}

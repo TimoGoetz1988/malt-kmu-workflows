@@ -1,0 +1,11 @@
+.env.1password
+var/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.git/
+.github/
+offers/
+07_docs/
+tests/RESULTS.md
+.DS_Store

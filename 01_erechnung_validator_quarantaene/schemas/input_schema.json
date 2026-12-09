@@ -1,0 +1,54 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow01ERechnungInput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tenant_id",
+    "document_format",
+    "invoice_number",
+    "issue_date",
+    "supplier_vat_id",
+    "supplier_name",
+    "supplier_iban",
+    "currency",
+    "net_amount",
+    "tax_amount",
+    "gross_amount",
+    "line_items"
+  ],
+  "properties": {
+    "tenant_id": { "type": "string" },
+    "document_format": { "type": "string", "enum": ["XRECHNUNG_XML", "ZUGFERD_PDF", "STRUCTURED_JSON"] },
+    "file_path": { "type": "string" },
+    "xml_content": { "type": "string" },
+    "invoice_number": { "type": "string" },
+    "issue_date": { "type": "string" },
+    "due_date": { "type": "string" },
+    "buyer_reference": { "type": "string" },
+    "supplier_vat_id": { "type": "string" },
+    "supplier_name": { "type": "string" },
+    "supplier_iban": { "type": "string" },
+    "currency": { "type": "string" },
+    "net_amount": { "type": "string" },
+    "tax_amount": { "type": "string" },
+    "gross_amount": { "type": "string" },
+    "remark": { "type": "string" },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["description", "net_amount", "tax_rate", "tax_amount", "gross_amount"],
+        "properties": {
+          "description": { "type": "string" },
+          "net_amount": { "type": "string" },
+          "tax_rate": { "type": "string" },
+          "tax_amount": { "type": "string" },
+          "gross_amount": { "type": "string" },
+          "category_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

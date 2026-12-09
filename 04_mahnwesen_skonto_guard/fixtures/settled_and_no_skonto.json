@@ -1,0 +1,30 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "evaluation_date": "2026-12-01",
+  "target_system": "lexware",
+  "open_items": [
+    {
+      "direction": "PAYABLE",
+      "document_number": "ER-2026-903",
+      "counterparty_name": "Grosshandel Mueller KG",
+      "gross_amount": "1000.00",
+      "paid_amount": "0.00",
+      "due_date": "2026-12-31",
+      "skonto_deadline": "2026-12-20",
+      "skonto_percent": "2.00",
+      "status_code": "open",
+      "has_open_dispute": false
+    },
+    {
+      "direction": "RECEIVABLE",
+      "document_number": "AR-2026-3900",
+      "counterparty_name": "Kunde Bereits Bezahlt",
+      "gross_amount": "800.00",
+      "paid_amount": "800.00",
+      "due_date": "2026-11-01",
+      "status_code": "paid",
+      "current_dunning_level": 1,
+      "has_open_dispute": false
+    }
+  ]
+}

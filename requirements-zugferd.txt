@@ -1,0 +1,2 @@
+-r requirements.txt
+factur-x>=3.6,<4

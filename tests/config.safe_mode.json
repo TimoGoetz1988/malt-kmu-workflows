@@ -1,0 +1,16 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "company_name": "Muster SHK Meisterbetrieb GmbH",
+  "country": "DE",
+  "currency": "EUR",
+  "safe_mode": true,
+  "accounting_adapter": "lexware",
+  "industry_adapter": "hero",
+  "dry_run": true,
+  "storage": {
+    "audit_log_path": "var/test_run_safe/audit/audit_log.jsonl",
+    "state_db_path": "var/test_run_safe/state/idempotency_store.json",
+    "quarantine_dir": "var/test_run_safe/quarantine",
+    "draft_outbox_dir": "var/test_run_safe/drafts"
+  }
+}

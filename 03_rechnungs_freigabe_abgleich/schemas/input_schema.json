@@ -1,0 +1,81 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow03FreigabeAbgleichInput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["tenant_id", "invoice", "purchase_order", "delivery_note"],
+  "properties": {
+    "tenant_id": { "type": "string" },
+    "invoice": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["invoice_number", "supplier_vat_id", "gross_amount", "net_amount", "issue_date", "lines"],
+      "properties": {
+        "invoice_number": { "type": "string" },
+        "supplier_vat_id": { "type": "string" },
+        "gross_amount": { "type": "string" },
+        "net_amount": { "type": "string" },
+        "issue_date": { "type": "string" },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sku", "description", "quantity", "unit_price_net", "net_amount"],
+            "properties": {
+              "sku": { "type": "string" },
+              "description": { "type": "string" },
+              "quantity": { "type": "string" },
+              "unit_price_net": { "type": "string" },
+              "net_amount": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "purchase_order": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["po_number", "supplier_vat_id", "net_amount", "lines"],
+      "properties": {
+        "po_number": { "type": "string" },
+        "supplier_vat_id": { "type": "string" },
+        "net_amount": { "type": "string" },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sku", "quantity", "unit_price_net"],
+            "properties": {
+              "sku": { "type": "string" },
+              "quantity": { "type": "string" },
+              "unit_price_net": { "type": "string" }
+            }
+          }
+        }
+      }
+    },
+    "delivery_note": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["delivery_note_number", "delivery_date", "lines"],
+      "properties": {
+        "delivery_note_number": { "type": "string" },
+        "delivery_date": { "type": "string" },
+        "lines": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "additionalProperties": false,
+            "required": ["sku", "delivered_quantity"],
+            "properties": {
+              "sku": { "type": "string" },
+              "delivered_quantity": { "type": "string" }
+            }
+          }
+        }
+      }
+    }
+  }
+}

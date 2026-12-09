@@ -1,0 +1,23 @@
+{
+  "tenant_id": "fremder_mandant_gmbh",
+  "source_system": "hero",
+  "target_system": "lexware",
+  "external_id": "HERO-DOC-999999",
+  "document_number": "AR-2026-9999",
+  "issue_date": "2026-11-29",
+  "party_name": "Fremder Kunde GmbH",
+  "currency": "EUR",
+  "net_amount": "1000.00",
+  "tax_amount": "190.00",
+  "gross_amount": "1190.00",
+  "line_items": [
+    {
+      "description": "Cross-Tenant-Test",
+      "net_amount": "1000.00",
+      "tax_rate": "19",
+      "tax_amount": "190.00",
+      "gross_amount": "1190.00",
+      "category_id": "TEST"
+    }
+  ]
+}

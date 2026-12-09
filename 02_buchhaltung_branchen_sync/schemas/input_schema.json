@@ -1,0 +1,55 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Workflow02BranchenSyncInput",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "tenant_id",
+    "source_system",
+    "target_system",
+    "external_id",
+    "document_number",
+    "issue_date",
+    "party_name",
+    "currency",
+    "net_amount",
+    "tax_amount",
+    "gross_amount",
+    "line_items"
+  ],
+  "properties": {
+    "tenant_id": { "type": "string" },
+    "source_system": { "type": "string", "enum": ["hero", "pds_shk", "orderbird"] },
+    "target_system": { "type": "string", "enum": ["lexware", "sevdesk"] },
+    "external_id": { "type": "string" },
+    "document_type": { "type": "string" },
+    "project_nr": { "type": "string" },
+    "pos_register_id": { "type": "string" },
+    "document_number": { "type": "string" },
+    "issue_date": { "type": "string" },
+    "due_date": { "type": "string" },
+    "party_name": { "type": "string" },
+    "currency": { "type": "string" },
+    "net_amount": { "type": "string" },
+    "tax_amount": { "type": "string" },
+    "gross_amount": { "type": "string" },
+    "finalize_requested": { "type": "boolean" },
+    "approval_token": { "type": "string" },
+    "line_items": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["description", "net_amount", "tax_rate", "tax_amount", "gross_amount"],
+        "properties": {
+          "description": { "type": "string" },
+          "net_amount": { "type": "string" },
+          "tax_rate": { "type": "string" },
+          "tax_amount": { "type": "string" },
+          "gross_amount": { "type": "string" },
+          "category_id": { "type": "string" }
+        }
+      }
+    }
+  }
+}

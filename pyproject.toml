@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "malt-kmu-workflows"
+version = "0.1.0"
+description = "Deterministische KMU-Workflows für E-Rechnung, Sync, Abgleich, Mahnwesen und Compliance"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+license = { text = "MIT" }
+authors = [{ name = "Timo Götz" }]
+dependencies = [
+  "jsonschema>=4.23.0",
+]
+
+[project.optional-dependencies]
+zugferd = ["factur-x>=3.6"]
+dev = ["jsonschema>=4.23.0"]
+
+[project.scripts]
+malt-run = "malt_run.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["shared*", "malt_run*"]
+
+[tool.setuptools.package-data]
+"*" = ["py.typed"]

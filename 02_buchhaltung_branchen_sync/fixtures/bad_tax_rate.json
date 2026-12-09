@@ -1,0 +1,23 @@
+{
+  "tenant_id": "kmu_muster_shk_gmbh",
+  "source_system": "hero",
+  "target_system": "lexware",
+  "external_id": "HERO-DOC-150800",
+  "document_number": "AR-2026-4023",
+  "issue_date": "2026-11-29",
+  "party_name": "Bauherr Weber GmbH",
+  "currency": "EUR",
+  "net_amount": "1000.00",
+  "tax_amount": "200.00",
+  "gross_amount": "1200.00",
+  "line_items": [
+    {
+      "description": "Sonderleistung mit unzulaessigem Steuersatz",
+      "net_amount": "1000.00",
+      "tax_rate": "20",
+      "tax_amount": "200.00",
+      "gross_amount": "1200.00",
+      "category_id": "TEST"
+    }
+  ]
+}

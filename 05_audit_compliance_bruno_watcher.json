@@ -1,0 +1,17 @@
+{
+  "id": "05_audit_compliance_bruno_watcher",
+  "name": "Audit-, Compliance- und Bruno-Watcher",
+  "version": "1.0.0",
+  "status": "built_and_tested",
+  "dry_run_default": true,
+  "entrypoint": "05_audit_compliance_bruno_watcher/src/workflow.py",
+  "schema": "05_audit_compliance_bruno_watcher/schemas/input_schema.json",
+  "fixtures": [
+    "sample_input.json"
+  ],
+  "offer_price_eur": 1400,
+  "offer_duration_workdays": "3-4",
+  "docs": "05_audit_compliance_bruno_watcher/README.md",
+  "test_report": "tests/RESULTS.md",
+  "live_probe": "tests/LIVE_BRUNO_PROBE.md"
+}

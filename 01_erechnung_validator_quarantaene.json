@@ -1,0 +1,20 @@
+{
+  "id": "01_erechnung_validator_quarantaene",
+  "name": "E-Rechnung Validator und Quarantäne",
+  "version": "1.0.0",
+  "status": "built_and_tested",
+  "dry_run_default": true,
+  "entrypoint": "01_erechnung_validator_quarantaene/src/workflow.py",
+  "schema": "01_erechnung_validator_quarantaene/schemas/input_schema.json",
+  "fixtures": [
+    "sample_input.json",
+    "invalid_sum.json",
+    "changed_iban.json",
+    "injection.json",
+    "unknown_supplier.json"
+  ],
+  "offer_price_eur": 2400,
+  "offer_duration_workdays": "5-7",
+  "docs": "01_erechnung_validator_quarantaene/README.md",
+  "test_report": "tests/RESULTS.md"
+}
