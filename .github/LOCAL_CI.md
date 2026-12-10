@@ -13,4 +13,7 @@ cd /Volumes/EXT_AGI/06_automation/malt-workflows-boilerplate
 make docker-build
 ```
 
-Sammellauf: `/Volumes/EXT_AGI/08_ops/ci/run_malt_showcase_local.sh`
+```bash
+/Volumes/EXT_AGI/08_ops/ci/github_lint_and_check.sh --repo malt-kmu-workflows
+/Volumes/EXT_AGI/08_ops/ci/run_malt_showcase_local.sh
+```

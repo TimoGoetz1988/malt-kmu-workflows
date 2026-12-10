@@ -1,6 +1,6 @@
 # Testergebnisse
 
-- Zeitpunkt (UTC): 2026-12-10T11:46:16.096026+00:00
+- Zeitpunkt (UTC): 2026-12-10T13:33:16.493516+00:00
 - Python: 3.15.2
 - Modus: Dry-Run, keine Live-APIs, keine echten Secrets
 - Audit-Kette nach Lauf: valid=True, entries=19
